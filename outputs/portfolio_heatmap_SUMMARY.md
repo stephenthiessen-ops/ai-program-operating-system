@@ -1,4 +1,4 @@
-# Portfolio Heatmap Summary — Week Ending 2026-12-12
+# Portfolio Heatmap Summary — Week Ending 2026-12-18
 
 ## Highest Portfolio Risk Drivers (aggregate intensity)
 - **Due Proximity**: 20
